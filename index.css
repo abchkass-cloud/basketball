@@ -1,0 +1,52 @@
+body {
+    margin: 20px auto;
+    width:500px;
+    border-radius: 10px;
+    height:400px;
+    
+    
+}
+#first{
+    text-align: center;
+}
+
+#sec{
+    text-align: center;
+    
+}
+
+
+.zero{
+    background: black;
+    padding: 20px;
+    color: red;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    background:#001858;
+    padding:30px;
+     border-radius: 10px;
+     font-style: bold;
+     color: white;
+}
+
+.btn{
+    background: darkblue;
+    border: 1px solid white;
+    color: white;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+#reset{
+    width:80px;
+    height: 50px;
+    margin-top:150px ;
+    border: 1px solid black;
+    background: red;
+    color: white;
+    font-weight: 100;
+    border-radius: 5px;
+}
